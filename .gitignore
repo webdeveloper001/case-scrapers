@@ -26,3 +26,5 @@ venv
 #local files on macs
 .DS_STORE
 base/constants.py
+config.bat
+node_modules
